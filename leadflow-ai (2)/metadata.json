@@ -1,0 +1,5 @@
+{
+  "name": "LeadFlow AI",
+  "description": "South African lead automation system. Integrates with Apify Google Maps Scraper to process leads for Roofing & Home Renovation, organizing them by SA Province.",
+  "requestFramePermissions": []
+}
